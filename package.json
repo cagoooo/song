@@ -113,6 +113,7 @@
   "overrides": {
     "vitest": {
       "vite": "^7.3.8"
-    }
+    },
+    "@grpc/grpc-js": "^1.14.7"
   }
 }
